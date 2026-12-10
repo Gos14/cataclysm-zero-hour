@@ -1,0 +1,157 @@
+/* 16-Bit Nostalgic JRPG Styling - Eye Friendly & Crisp */
+
+:root {
+  --bg-deep: #12141a;
+  --panel-bg: #1a1e27;
+  --border-color: #2e3646;
+  --text-main: #e2e8f0;
+  --text-dim: #94a3b8;
+  --accent-gold: #f1c40f;
+  --accent-blue: #3498db;
+  --accent-red: #e74c3c;
+  --font-pixel: 'Consolas', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  font-family: var(--font-pixel);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#game-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 95vw;
+  max-height: 96vh;
+}
+
+/* Header */
+#jrpg-header {
+  width: 832px;
+  max-width: 95vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: var(--panel-bg);
+  border: 2px solid var(--border-color);
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+}
+
+.title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.game-badge {
+  background: #c0392b;
+  color: #fff;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.game-title {
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  color: var(--accent-gold);
+  white-space: nowrap;
+}
+
+.controls-hint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10.5px;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+kbd {
+  background: #28303e;
+  border: 1px solid #48546a;
+  color: #fff;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.pill-btn {
+  background: #252b38;
+  border: 1px solid #48546a;
+  color: #58a6ff;
+  font-family: inherit;
+  font-size: 10.5px;
+  font-weight: bold;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pill-btn:hover {
+  background: #323a4b;
+  color: #fff;
+}
+
+/* Main Canvas Viewport */
+#canvas-container {
+  position: relative;
+  border: 3px solid #34495e;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#game-canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  display: block;
+  width: 832px;
+  height: 576px;
+  max-width: 95vw;
+  max-height: calc(95vw * 0.692);
+}
+
+/* Footer */
+#jrpg-footer {
+  width: 832px;
+  max-width: 95vw;
+  padding: 8px 12px;
+  background-color: var(--panel-bg);
+  border: 2px solid var(--border-color);
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  font-size: 12px;
+  color: var(--text-dim);
+  text-align: center;
+}
+
+.footer-tip strong {
+  color: var(--accent-gold);
+}

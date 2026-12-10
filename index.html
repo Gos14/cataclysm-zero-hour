@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cataclysm: Zero Hour (16-Bit JRPG Edition)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrapper">
+    <!-- Retro Console Header -->
+    <header id="jrpg-header">
+      <div class="title-group">
+        <span class="game-badge">16-BIT JRPG</span>
+        <span class="game-title">CATACLYSM: ZERO HOUR</span>
+      </div>
+      <div class="controls-hint">
+        <span><kbd>WASD</kbd> Move</span>
+        <span><kbd>Space</kbd> Use</span>
+        <span><kbd>Shift</kbd> Sneak</span>
+        <span><kbd>Tab</kbd> Inv</span>
+        <span><kbd>C</kbd> Craft</span>
+        <span><kbd>Esc</kbd> Menu</span>
+        <button id="sound-btn" class="pill-btn">🔊 Sound: ON</button>
+      </div>
+    </header>
+
+    <!-- Main Game Canvas Container -->
+    <main id="canvas-container">
+      <canvas id="game-canvas"></canvas>
+    </main>
+
+    <!-- Bottom Guide Footer -->
+    <footer id="jrpg-footer">
+      <div class="footer-tip">
+        💡 <strong>Tip:</strong> Search crates, cars, dumpsters, and wild herbs with <kbd>Space</kbd>! Press <kbd>C</kbd> to turn tin cans, broken glass, rags, batteries &amp; herbs into weapons, splints, and bombs.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Game Scripts -->
+  <script src="audio.js"></script>
+  <script src="items.js"></script>
+  <script src="sprites.js"></script>
+  <script src="battle.js"></script>
+  <script src="game.js"></script>
+
+  <script>
+    // Audio toggle button listener
+    document.getElementById('sound-btn').addEventListener('click', function() {
+      const on = audio.toggle();
+      this.textContent = on ? '🔊 Sound: ON' : '🔈 Sound: OFF';
+    });
+  </script>
+</body>
+</html>
